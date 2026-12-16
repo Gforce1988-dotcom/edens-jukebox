@@ -1,4 +1,6 @@
 [
+  { "name": "", "artist": "", "file": "audio/peppatoilet.mp3", "art": "art/peppatoilet.png" },
+  { "name": "", "artist": "", "file": "audio/peppasuper.mp3", "art": "art/peppasuper.png" },
   { "name": "", "artist": "", "file": "audio/peppaswim.mp3", "art": "art/peppaswim.png" },
   { "name": "", "artist": "", "file": "audio/peppalost.mp3", "art": "art/peppalost.png" },
   { "name": "", "artist": "", "file": "audio/peppabed.mp3", "art": "art/peppabed.png" },
